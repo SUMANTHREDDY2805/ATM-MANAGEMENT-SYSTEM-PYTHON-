@@ -1,10 +1,9 @@
 # ATM-MANAGEMENT-SYSTEM-PYTHON-
 A simple Python bank management program using if-elif-else. It allows users to deposit money, withdraw cash while maintaining a minimum balance, and check the account balance through a menu-driven interface, demonstrating user input, conditional statements, and arithmetic operations.
-# Bank Management System (Python)
 
 ## Overview
 
-This is a simple Bank Management System developed in Python for beginners. The project demonstrates the use of conditional statements (`if`, `elif`, and `else`), user input, variables, and arithmetic operations to perform basic banking functions.
+This is a simple ATM  Management System developed in Python for beginners. The project demonstrates the use of conditional statements (`if`, `elif`, and `else`), user input, variables, and arithmetic operations to perform basic banking functions.
 
 ## Features
 
