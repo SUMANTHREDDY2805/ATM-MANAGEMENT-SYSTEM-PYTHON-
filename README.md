@@ -15,7 +15,7 @@ This is a simple ATM  Management System developed in Python for beginners. The p
 
 ## Technologies Used
 
-* Python 3
+* JUPYTER NOTEBOOK
 
 ## How It Works
 
